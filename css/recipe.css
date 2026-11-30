@@ -1,0 +1,27 @@
+*{
+    background-color: beige;
+    font-size: 22px;
+    margin:20px;
+
+}
+
+.back{
+    margin:20px;
+}
+
+.heading{
+    font-size: larger;
+    font-family: fantasy;
+    letter-spacing:1px ;
+    font-weight: 100;
+}
+
+.food{
+    
+}
+
+.ingredients,
+.directions{
+    padding: 10px;
+    font-style: oblique;
+}
